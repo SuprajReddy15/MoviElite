@@ -1,12 +1,52 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React</title>
+
+    <!-- Title + SEO -->
+    <title>MoviElite 🎬 - Stream Movies & Shows</title>
+    <meta
+      name="description"
+      content="MoviElite - Your personalized movie streaming platform. Explore trending, popular, and top-rated movies with a sleek modern UI."
+    />
+
+    <!-- Fonts (for modern UI feel) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                DEFAULT: "#e50914", // Netflix-ish but we can change
+                light: "#ff4d4d",
+                dark: "#b20710",
+              },
+              secondary: {
+                DEFAULT: "#0f172a", // deep slate
+                light: "#1e293b",
+              },
+              accent: {
+                DEFAULT: "#14b8a6", // teal highlight
+              },
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body>
+  <body class="bg-secondary text-white font-sans">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
